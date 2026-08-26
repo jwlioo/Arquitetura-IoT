@@ -1,6 +1,4 @@
 # Arquitetura IoT na AWS: Mobile + MQTT + Node-RED
-
-**Dupla:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 **Disciplina:** Computação em Nuvem
 **Data:** 25/08/2026
 
